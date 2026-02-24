@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-02-24T12:12:51.691706",
+  "accuracy_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_alarm_rate": 0.0,
+    "miss_rate": 0.0,
+    "status": "\u2705 PASS"
+  },
+  "maintenance_schedule": [
+    {
+      "machine_id": 1,
+      "avg_failure_prob": 0.2303,
+      "priority": "LOW",
+      "action": "Continue standard monthly schedule",
+      "due": "Monthly"
+    },
+    {
+      "machine_id": 2,
+      "avg_failure_prob": 0.101,
+      "priority": "LOW",
+      "action": "Continue standard monthly schedule",
+      "due": "Monthly"
+    },
+    {
+      "machine_id": 3,
+      "avg_failure_prob": 0.2607,
+      "priority": "LOW",
+      "action": "Continue standard monthly schedule",
+      "due": "Monthly"
+    },
+    {
+      "machine_id": 4,
+      "avg_failure_prob": 0.1898,
+      "priority": "LOW",
+      "action": "Continue standard monthly schedule",
+      "due": "Monthly"
+    },
+    {
+      "machine_id": 5,
+      "avg_failure_prob": 0.2697,
+      "priority": "LOW",
+      "action": "Continue standard monthly schedule",
+      "due": "Monthly"
+    }
+  ],
+  "downtime_analysis": {
+    "high_risk_machines": 0,
+    "avoided_downtime_hours": 0,
+    "cost_savings_usd": 0
+  },
+  "data_drift": {
+    "temperature_c": {
+      "historical_mean": 83.279,
+      "recent_mean": 83.461,
+      "relative_shift": 0.0022,
+      "drifted": "False"
+    },
+    "vibration_mm_s": {
+      "historical_mean": 5.34,
+      "recent_mean": 5.33,
+      "relative_shift": 0.0018,
+      "drifted": "False"
+    },
+    "pressure_bar": {
+      "historical_mean": 113.444,
+      "recent_mean": 113.181,
+      "relative_shift": 0.0023,
+      "drifted": "False"
+    },
+    "rpm": {
+      "historical_mean": 1501.706,
+      "recent_mean": 1500.566,
+      "relative_shift": 0.0008,
+      "drifted": "False"
+    },
+    "current_amp": {
+      "historical_mean": 23.921,
+      "recent_mean": 24.063,
+      "relative_shift": 0.0059,
+      "drifted": "False"
+    },
+    "runtime_hours": {
+      "historical_mean": 4326.636,
+      "recent_mean": 4390.615,
+      "relative_shift": 0.0148,
+      "drifted": "False"
+    },
+    "oil_quality_pct": {
+      "historical_mean": 64.05,
+      "recent_mean": 63.846,
+      "relative_shift": 0.0032,
+      "drifted": "False"
+    },
+    "noise_db": {
+      "historical_mean": 68.252,
+      "recent_mean": 68.523,
+      "relative_shift": 0.004,
+      "drifted": "False"
+    }
+  },
+  "health_status": "HEALTHY"
+}

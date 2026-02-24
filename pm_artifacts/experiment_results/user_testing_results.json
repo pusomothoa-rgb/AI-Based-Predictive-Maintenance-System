@@ -1,0 +1,82 @@
+[
+  {
+    "tester_id": "U001",
+    "tester_name": "Alice (Chief Engineer)",
+    "role": "technical",
+    "task_scores": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "completion_rate": 0.8,
+    "satisfaction": 4.6,
+    "feedback": "Alert thresholds need documentation",
+    "timestamp": "2026-02-24T12:35:51.450190"
+  },
+  {
+    "tester_id": "U002",
+    "tester_name": "Bob (Floor Supervisor)",
+    "role": "operational",
+    "task_scores": [
+      2,
+      0,
+      2,
+      1,
+      1
+    ],
+    "completion_rate": 0.4,
+    "satisfaction": 3.7,
+    "feedback": "Dashboard is easy to understand",
+    "timestamp": "2026-02-24T12:35:51.450443"
+  },
+  {
+    "tester_id": "U003",
+    "tester_name": "Carol (Data Analyst)",
+    "role": "technical",
+    "task_scores": [
+      1,
+      2,
+      2,
+      1,
+      2
+    ],
+    "completion_rate": 0.6,
+    "satisfaction": 3.8,
+    "feedback": "Need webhook support for PLC integration",
+    "timestamp": "2026-02-24T12:35:51.450652"
+  },
+  {
+    "tester_id": "U004",
+    "tester_name": "David (Plant Manager)",
+    "role": "management",
+    "task_scores": [
+      1,
+      2,
+      2,
+      2,
+      1
+    ],
+    "completion_rate": 0.6,
+    "satisfaction": 4.3,
+    "feedback": "Need monthly summary email report",
+    "timestamp": "2026-02-24T12:35:51.450885"
+  },
+  {
+    "tester_id": "U005",
+    "tester_name": "Eve (Maintenance Tech)",
+    "role": "operational",
+    "task_scores": [
+      2,
+      1,
+      0,
+      0,
+      1
+    ],
+    "completion_rate": 0.2,
+    "satisfaction": 3.7,
+    "feedback": "Colour coding for risk levels is helpful",
+    "timestamp": "2026-02-24T12:35:51.451096"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "reviewer": "Chief Engineer",
+    "date": "2026-02-24T12:13:07.938953",
+    "machine_id": 3,
+    "issue": "Model missed early bearing wear \u2014 vibration threshold too high",
+    "type": "false_negative",
+    "priority": "HIGH",
+    "suggestion": "Lower vibration alert threshold; add vibration trend feature"
+  },
+  {
+    "reviewer": "Floor Supervisor",
+    "date": "2026-02-24T12:13:07.938977",
+    "machine_id": 2,
+    "issue": "Too many false alarms overnight \u2014 operators ignoring warnings",
+    "type": "false_positive",
+    "priority": "MEDIUM",
+    "suggestion": "Require 3 consecutive high readings before alerting"
+  },
+  {
+    "reviewer": "Maintenance Lead",
+    "date": "2026-02-24T12:13:07.938981",
+    "machine_id": 5,
+    "issue": "Oil quality degradation is leading indicator not captured well",
+    "type": "feature_gap",
+    "priority": "MEDIUM",
+    "suggestion": "Add oil_change_days_overdue feature; reduce oil sample interval"
+  },
+  {
+    "reviewer": "Data Engineer",
+    "date": "2026-02-24T12:13:07.938984",
+    "machine_id": null,
+    "issue": "Seasonal temperature effects causing drift in winter months",
+    "type": "data_quality",
+    "priority": "LOW",
+    "suggestion": "Add ambient_temperature_c and season_flag features"
+  }
+]

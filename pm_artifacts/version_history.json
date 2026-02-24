@@ -1,0 +1,15 @@
+[
+  {
+    "version": "v2",
+    "date": "2026-02-24T12:13:13.601994",
+    "accuracy": 0.9991666666666666,
+    "f1_score": 0.9979550102249489,
+    "n_features": 12,
+    "improvements": [
+      "Lower vibration alert threshold; add vibration trend feature",
+      "Require 3 consecutive high readings before alerting",
+      "Add oil_change_days_overdue feature; reduce oil sample interval",
+      "Add ambient_temperature_c and season_flag features"
+    ]
+  }
+]
